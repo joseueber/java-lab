@@ -16,7 +16,7 @@ A hands-on learning repository focused on mastering Java, strengthening software
 | Technology         | Version |
 |--------------------|---------|
 | Java               | 25 LTS  |
-| Gradle             | 9.7.1   |
+| Gradle             | 9.6.1   |
 | Gradle DSL         | Kotlin  |
 | JUnit              | 5.14.5  |
 | Spotless           | 8.12.0  |

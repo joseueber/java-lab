@@ -34,6 +34,7 @@ spotless {
     java {
         googleJavaFormat("1.36.1")
         removeUnusedImports()
+        forbidWildcardImports()
         trimTrailingWhitespace()
         endWithNewline()
     }
