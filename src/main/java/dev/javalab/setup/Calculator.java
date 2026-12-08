@@ -1,5 +1,10 @@
 package dev.javalab.setup;
 
+import java.util.Locale;
+import java.util.Optional;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+
 public class Calculator {
 
   public int add(int a, int b) {
@@ -23,6 +28,10 @@ public class Calculator {
   }
 
   void main() {
-    System.out.println(add(10, 5));
+    Locale.setDefault(Locale.ENGLISH);
+    var logger = Logger.getLogger(getClass().getName());
+    var result = Optional.of(add(10, 5));
+
+    result.ifPresent(r -> logger.log(Level.INFO, Integer.toString(r)));
   }
 }
